@@ -18,6 +18,11 @@ When using the USB Dongle on Linux:
 
 The workaround uses the Linux `xpad` driver and registers the receiver's USB ID:
 
+Install the xpad driver using : 
+- `sudo pacman -S xpad` for arch
+- `sudo apt install xpad` for ubuntu/debian
+- `sudo dnf install xpad` for fedora
+  
 ```bash
 sudo modprobe xpad
 echo "0283 0001" | sudo tee /sys/bus/usb/drivers/xpad/new_id
