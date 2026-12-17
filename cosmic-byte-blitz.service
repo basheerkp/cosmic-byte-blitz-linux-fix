@@ -1,0 +1,14 @@
+
+[Unit]
+Description=Cosmic Byte Blitz XInput Driver Fix
+After=systemd-modules-load.service
+
+[Service]
+Type=oneshot
+ExecStartPre=/usr/bin/modprobe xpad
+ExecStart=/bin/sh -c 'echo "0283 0001" > /sys/bus/usb/drivers/xpad/new_id'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
+
