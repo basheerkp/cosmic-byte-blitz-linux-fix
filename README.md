@@ -1,15 +1,15 @@
 # Cosmic Byte Blitz Linux Fix
 
-A Linux workaround for the Cosmic Byte Blitz wireless USB receiver, which may fail to register controller inputs correctly.
+A Linux workaround for the Cosmic Byte Blitz USB Dongle, which mostly fails to register controller inputs correctly as the system is identified as an Android bec of the linux kernel.
 
 Tested on:
 - CachyOS (Arch Linux)
 - Linux kernel: CachyOS BORE
-- Cosmic Byte Blitz Tri-Mode Controller
+- Cosmic Byte Blitz Controller
 
 ## Problem
 
-When using the 2.4 GHz USB receiver on Linux:
+When using the USB Dongle on Linux:
 - The controller may be detected as a keyboard/mouse.
 - Gamepad inputs may not register.
 - Button mapping may be incorrect.
@@ -33,6 +33,4 @@ See `cosmic-byte-blitz.service`.
 
 ## Disclaimer
 
-This is an unofficial community workaround. It is not affiliated with Cosmic Byte.
-
-Hardware revisions, receiver firmware and kernel versions may affect compatibility.
+This is an unofficial community workaround, I found this from `https://github.com/TRAPGAMER99/fix-cosmic-byte-blitz-on-linux` and turned it to a one time setup service instead a script you have to run on every boot, Thanks to `www.github.com/TRAPGAMER99`. It is not affiliated with Cosmic Byte.
